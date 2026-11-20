@@ -1,6 +1,6 @@
 # PsyConnect
 
-Projeto acadêmico da disciplina de Análise Orientada a Objetos do Centro Universitário Jorge Amado (UNIJORGE), desenvolvido para a AV3.
+Projeto acadêmico da disciplina de Modelagem Orientada a Objetos do Centro Universitário Jorge Amado (UNIJORGE), desenvolvido para a AV3.
 
 O PsyConnect é uma proposta de plataforma web para uma organização que reúne psicólogos de diferentes áreas. No cenário estudado, a equipe mantém cadastros, horários e permissões de acesso em ferramentas separadas. Para identificar quem acompanha um paciente ou verificar a situação de uma consulta, os profissionais precisam cruzar informações de fontes diferentes.
 
@@ -14,4 +14,12 @@ O agendamento representa a reserva de um horário. Quando a consulta acontece, o
 
 O trabalho da AV3 consiste na modelagem da plataforma. O Documento de Visão e Escopo descreve o problema, os objetivos, as responsabilidades de cada perfil e as regras iniciais que orientam a solução.
 
-[**Ler o Documento de Visão e Escopo em PDF**](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo_v1.2.pdf) · [Abrir a versão editável em Word](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo_v1.2.docx)
+[**Ler o Documento de Visão e Escopo em PDF**](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo.pdf) · [Abrir o documento editável em Word](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo.docx)
+
+[Requisitos e casos de uso em PDF](docs/02-requisitos-e-casos-de-uso/PsyConnect_Requisitos_e_Casos_de_Uso.pdf) · [Documento em Word](docs/02-requisitos-e-casos-de-uso/PsyConnect_Requisitos_e_Casos_de_Uso.docx) · [Diagrama editável](docs/02-requisitos-e-casos-de-uso/Casos_de_uso.svg)
+
+[Diagrama de contexto editável](docs/01-visao-e-escopo/Diagrama_de_contexto.svg)
+
+[Modelo de domínio em PDF](docs/03-diagramas-uml/PsyConnect_Modelo_de_Dominio.pdf) · [Diagrama de classes](docs/03-diagramas-uml/Diagrama_de_classes.drawio) · [Diagrama de objetos](docs/03-diagramas-uml/Diagrama_de_objetos.drawio)
+
+[Persistência e dicionário em PDF](docs/04-persistencia/PsyConnect_Persistencia_e_Dicionario.pdf) · [DER editável](docs/04-persistencia/DER_logico.drawio)
