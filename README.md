@@ -1,33 +1,17 @@
-# PsyConnect — AV3 de Análise Orientada a Objetos
+# PsyConnect
 
-Projeto de modelagem de uma plataforma para psicólogos de diferentes áreas de atuação. A etapa atual é a revisão do Documento de Visão e Escopo.
+Projeto acadêmico da disciplina de Análise Orientada a Objetos do Centro Universitário Jorge Amado (UNIJORGE), desenvolvido para a AV3.
 
-| Pasta | Uso |
-| --- | --- |
-| [Visão e escopo](docs/01-visao-e-escopo/) | Documento editável e PDF da mesma revisão |
-| [Requisitos e casos de uso](docs/02-requisitos-e-casos-de-uso/) | Reserva para a próxima etapa, sujeita a aprovação |
-| [Diagramas UML](docs/03-diagramas-uml/) | Modelos do sistema |
-| [Persistência](docs/04-persistencia/) | Modelagem dos dados |
-| [Arquitetura e qualidade](docs/05-arquitetura-e-qualidade/) | Decisões arquiteturais e critérios de qualidade |
+O PsyConnect é uma proposta de plataforma web para uma organização que reúne psicólogos de diferentes áreas. No cenário estudado, a equipe mantém cadastros, horários e permissões de acesso em ferramentas separadas. Para identificar quem acompanha um paciente ou verificar a situação de uma consulta, os profissionais precisam cruzar informações de fontes diferentes.
 
-## Versões da visão e escopo
+## A plataforma proposta
 
-| Versão | Situação |
-| --- | --- |
-| v1.1 | Aprovada na conversa do projeto. Original preservado em docs/01-visao-e-escopo/historico/. |
-| v1.2 | Revisão editorial disponível em [Word](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo_v1.2.docx) e [PDF](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo_v1.2.pdf). |
+A proposta reúne os cadastros de psicólogos e pacientes, os vínculos entre eles e a agenda de consultas. O administrador gerencia as contas e permissões. O atendente cuida dos cadastros e agendamentos, o psicólogo acompanha sua agenda e os pacientes vinculados a ele, e o paciente consulta seus próprios agendamentos.
 
-Use o mesmo nome-base para o Word e o PDF, por exemplo, `PsyConnect_Visao_e_Escopo_v1.2`. Conserve a versão aprovada anterior e atualize o histórico a cada entrega.
+O agendamento representa a reserva de um horário. Quando a consulta acontece, o atendimento registra sua realização com os dados administrativos necessários. A proposta também prevê lembretes automáticos antes das consultas, com mensagens que preservam a privacidade do paciente.
 
-## Conferência da etapa 1
+## Documentação
 
-O barema AV3-AOO.docx pede visão, contexto, problema, objetivos, fronteiras e premissas. Também menciona restrições. Na revisão, conferir se o escopo incluído continua delimitando a plataforma após a retirada da seção solicitada. Comparar o restante do texto e das tabelas com a v1.1 antes de liberar o PDF.
+O trabalho da AV3 consiste na modelagem da plataforma. O Documento de Visão e Escopo descreve o problema, os objetivos, as responsabilidades de cada perfil e as regras iniciais que orientam a solução.
 
-## Apresentação dos documentos
-
-Usar Calibri 10 em todo o documento, inclusive títulos, tabelas e rodapés. Aplicar preto aos títulos e distinguir os níveis por negrito e espaçamento. Usar página A4 com margens superior e esquerda de 3 cm e inferior e direita de 2 cm como padrão inspirado na ABNT.
-
-## Publicação futura no GitHub
-
-Ao publicar, coloque este README na raiz do repositório e preserve a estrutura de docs. Os arquivos .gitkeep permitem incluir pastas vazias no controle de versão. Antes de registrar uma entrega, confira o número da versão no nome dos arquivos e no histórico acima.
-
+[**Ler o Documento de Visão e Escopo em PDF**](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo_v1.2.pdf) · [Abrir a versão editável em Word](docs/01-visao-e-escopo/PsyConnect_Visao_e_Escopo_v1.2.docx)
