@@ -23,3 +23,5 @@ O trabalho da AV3 consiste na modelagem da plataforma. O Documento de Visão e E
 [Modelo de domínio em PDF](docs/03-diagramas-uml/PsyConnect_Modelo_de_Dominio.pdf) · [Diagrama de classes](docs/03-diagramas-uml/Diagrama_de_classes.drawio) · [Diagrama de objetos](docs/03-diagramas-uml/Diagrama_de_objetos.drawio)
 
 [Persistência e dicionário em PDF](docs/04-persistencia/PsyConnect_Persistencia_e_Dicionario.pdf) · [DER editável](docs/04-persistencia/DER_logico.drawio)
+
+[Comportamento e arquitetura em PDF](docs/05-arquitetura-e-qualidade/PsyConnect_Comportamento_e_Arquitetura.pdf) · [Diagramas editáveis](docs/05-arquitetura-e-qualidade/diagramas/)
