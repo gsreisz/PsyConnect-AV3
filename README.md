@@ -29,3 +29,5 @@ O trabalho da AV3 consiste na modelagem da plataforma. O Documento de Visão e E
 [Matriz de rastreabilidade em Excel](docs/05-arquitetura-e-qualidade/PsyConnect_Matriz_de_Rastreabilidade.xlsx)
 
 [Plano de Qualidade em PDF](docs/05-arquitetura-e-qualidade/PsyConnect_Plano_de_Qualidade.pdf) · [Plano em Word](docs/05-arquitetura-e-qualidade/PsyConnect_Plano_de_Qualidade.docx)
+
+[Aplicação das normas e autoavaliação do processo em PDF](docs/05-arquitetura-e-qualidade/PsyConnect_Aplicacao_das_Normas_e_Autoavaliacao.pdf) · [Documento em Word](docs/05-arquitetura-e-qualidade/PsyConnect_Aplicacao_das_Normas_e_Autoavaliacao.docx)
