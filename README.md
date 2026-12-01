@@ -12,7 +12,7 @@ O agendamento representa a reserva de um horário. Quando a consulta acontece, o
 
 ## Documentação
 
-[**Dossiê final de modelagem (PDF)**](docs/06-dossie/PsyConnect_Dossie_de_Modelagem.pdf) · [Versão editável (Word)](docs/06-dossie/PsyConnect_Dossie_de_Modelagem.docx)
+[**Dossiê final de modelagem (PDF)**](docs/06-dossie/PsyConnect_Dossie_de_Modelagem.pdf) · [Versão editável (Word)](docs/06-dossie/PsyConnect_Dossie_de_Modelagem.docx) · [Vídeo](docs/07-video/IMG_0487.mp4)
 
 O trabalho da AV3 consiste na modelagem da plataforma. O Documento de Visão e Escopo descreve o problema, os objetivos, as responsabilidades de cada perfil e as regras iniciais que orientam a solução.
 
